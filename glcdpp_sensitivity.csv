@@ -1,0 +1,8 @@
+﻿glcdpp_flux,glucose_uptake,o2_uptake,gdpfuc_flux,product_yield,status
+0.0000,7.1600,6.3825,0.4411,0.0616,optimal
+0.5000,7.1600,6.3702,0.3575,0.0499,optimal
+1.0000,7.1600,6.3578,0.2728,0.0381,optimal
+1.5000,7.1600,6.3453,0.1882,0.0263,optimal
+2.0000,7.1600,6.3329,0.1035,0.0145,optimal
+2.5000,7.1600,6.3204,0.0188,0.0026,optimal
+3.0000,,,,,infeasible

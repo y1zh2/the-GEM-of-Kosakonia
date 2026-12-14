@@ -1,0 +1,5 @@
+item,reaction_id,flux
+GDP-L-FUC production,DM_gdpfuc_c,0.07760927743085871
+glucose uptake,SK_glc__D_e,-1.389830508474461
+O2 uptake,EX_o2_e,-1.23773416592318
+CS (citrate synthase),CS,1.0

@@ -1,0 +1,94 @@
+reaction_id,name,equation,reversible,lower_bound,upper_bound,flux,abs_flux,objective_coefficient,subsystem,gene_reaction_rule,compartment
+EX_h2o_e,EX_h2o_e,h2o_e <=> ,True,-1000.0,1000.0,4.426404995539247,4.426404995539247,0.0,,,C_e
+H2Ot,H2O transport via diffusion,h2o_e <=> h2o_c,True,-1000.0,1000.0,-4.426404995539247,4.426404995539247,0.0,,spontaneous,C_c;C_e
+ATPS4rpp,ATP synthase (four protons for one ATP) (periplasm),adp_c + 4.0 h_p + pi_c --> atp_c + h2o_c + 3.0 h_c,False,0.0,1000.0,3.601248884923875,3.601248884923875,0.0,,(orf04278 and orf04279 and orf04280 and orf04281 and orf04282 and orf04283 and orf04284 and orf04285) or (orf04277 and orf04278 and orf04279 and orf04280 and orf04281 and orf04282 and orf04283 and orf04284 and orf04285),C_c;C_p
+GAPD,Glyceraldehyde-3-phosphate dehydrogenase,g3p_c + nad_c + pi_c --> 13dpg_c + h_c + nadh_c,False,0.0,1000.0,2.5727029437999636,2.5727029437999636,0.0,,orf01955 or orf02545,C_c
+PGK,Phosphoglycerate kinase,3pg_c + atp_c <=> 13dpg_c + adp_c,True,-1000.0,1000.0,-2.4950936663691046,2.4950936663691046,0.0,,orf00704,C_c
+NADH16pp,NADH dehydrogenase (ubiquinone-8 & 3 protons) (periplasm),4.0 h_c + nadh_c + q8_c --> 3.0 h_p + nad_c + q8h2_c,False,0.0,1000.0,2.4754683318463595,2.4754683318463595,0.0,,(orf01395 and orf01396 and orf01398 and orf01400 and orf01401 and orf01403 and orf01405 and orf01406) or (orf01394 and orf01395 and orf01396 and orf01397 and orf01398 and orf01400 and orf01401 and orf01402 and orf01403 and orf01404 and orf01405) or (orf01394 and orf01395 and orf01396 and orf01397 and orf01398 and orf01399 and orf01400 and orf01401 and orf01402 and orf01403 and orf01404 and orf01405) or (orf01395 and orf01396 and orf01397 and orf01398 and orf01399 and orf01400 and orf01401 and orf01402 and orf01403 and orf01404 and orf01405 and orf01406) or (orf01394 and orf01395 and orf01396 and orf01397 and orf01398 and orf01399 and orf01400 and orf01401 and orf01402 and orf01403 and orf01404 and orf01405 and orf01406),C_c;C_p
+ENO,Enolase,2pg_c <=> h2o_c + pep_c,True,-1000.0,1000.0,2.252453166815155,2.252453166815155,0.0,,orf03451,C_c
+PGM,Phosphoglycerate mutase,2pg_c <=> 3pg_c,True,-1000.0,1000.0,-2.252453166815155,2.252453166815155,0.0,,orf00118 or orf03018 or orf03663,C_c
+CYTBO3_4pp,Cytochrome oxidase bo3 (ubiquinol-8: 4 protons) (periplasm),4.0 h_c + 0.5 o2_c + q8h2_c --> h2o_c + 4.0 h_p + q8_c,False,0.0,1000.0,1.9415700267616582,1.9415700267616582,0.0,,orf03296 or (orf03295 and orf03296 and orf03297 and orf03298),C_c;C_p
+PPA,Inorganic diphosphatase,h2o_c + ppi_c --> h_c + 2.0 pi_c,False,0.0,1000.0,1.4076717216769559,1.4076717216769559,0.0,,orf00828 or orf01179 or orf01491 or orf03842,C_c
+GLCtex,Glucose transport via diffusion (extracellular to periplasm),glc__D_e --> glc__D_p,False,0.0,1000.0,1.3898305084744613,1.3898305084744613,0.0,,orf03414,C_e;C_p
+GLCt2pp,D-glucose transport in via proton symport (periplasm),glc__D_p + h_p --> glc__D_c + h_c,False,0.0,1000.0,1.3898305084744613,1.3898305084744613,0.0,,orf00696,C_c;C_p
+SK_glc__D_e,EX_glc__D_e,glc__D_e <=> ,True,-7.16,1000.0,-1.389830508474461,1.389830508474461,0.0,,,C_e
+XYLI2,Xylose isomerase,glc__D_c <=> fru_c,True,-1000.0,1000.0,1.389830508474461,1.389830508474461,0.0,,orf00144,C_c
+HEX7,Hexokinase (D-fructose:ATP),atp_c + fru_c --> adp_c + f6p_c + h_c,False,0.0,1000.0,1.3898305084744598,1.3898305084744598,0.0,,orf00945 or orf03357 or orf03958,C_c
+ADK1,Adenylate kinase,amp_c + atp_c --> 2.0 adp_c,False,0.0,1000.0,1.3300624442460973,1.3300624442460973,0.0,,orf03224,C_c
+F6PA,Fructose 6-phosphate aldolase,f6p_c <=> dha_c + g3p_c,True,-1000.0,1000.0,1.2604817127563617,1.2604817127563617,0.0,,orf04183,C_c
+TPI,Triose-phosphate isomerase,dhap_c <=> g3p_c,True,-1000.0,1000.0,1.2604817127563617,1.2604817127563617,0.0,,orf04204,C_c
+PPC,Phosphoenolpyruvate carboxylase,co2_c + h2o_c + pep_c --> h_c + oaa_c + pi_c,False,0.0,1000.0,1.2524531668152388,1.2524531668152388,0.0,,orf00935 or orf04180,C_c
+O2tpp,O2 transport via diffusion (periplasm),o2_p --> o2_c,False,0.0,1000.0,1.23773416592318,1.23773416592318,0.0,,spontaneous,C_c;C_p
+O2tex,Oxygen transport via diffusion (extracellular to periplasm),o2_e --> o2_p,False,0.0,1000.0,1.23773416592318,1.23773416592318,0.0,,orf01433 or orf02817 or orf03204 or orf03414 or spontaneous,C_e;C_p
+EX_o2_e,EX_o2_e,o2_e <=> ,True,-1000.0,1000.0,-1.23773416592318,1.23773416592318,0.0,,,C_e
+NH4tpp,Ammonia reversible transport (periplasm),nh4_p --> nh4_c,False,0.0,1000.0,1.2230151650311196,1.2230151650311196,0.0,,orf03272 or spontaneous,C_c;C_p
+EX_nh4_e,EX_nh4_e,nh4_e <=> ,True,-1000.0,1000.0,-1.2230151650311196,1.2230151650311196,0.0,,,C_e
+NH4tex,Ammonia transport via diffusion (extracellular to periplasm),nh4_e --> nh4_p,False,0.0,1000.0,1.2230151650311196,1.2230151650311196,0.0,,orf01433 or orf02817 or orf03025 or orf03204 or orf03414 or spontaneous,C_e;C_p
+GLUDxi,Glutamate dehydrogenase  NAD,glu__L_c + h2o_c + nad_c <=> akg_c + h_c + nadh_c + nh4_c,True,-1000.0,1000.0,-1.0776092774307755,1.0776092774307755,0.0,,orf02528,C_c
+EX_h_e,EX_h_e,h_e <=> ,True,-1000.0,1000.0,1.0677966101694032,1.0677966101694032,0.0,,,C_e
+CS,Citrate synthase,accoa_c + h2o_c + oaa_c --> cit_c + coa_c + h_c,False,0.0,1.0,1.0,1.0,0.0,,orf03043,C_c
+DHAPT,Dihydroxyacetone phosphotransferase,dha_c + pep_c --> dhap_c + pyr_c,False,0.0,1000.0,0.9999999999999174,0.9999999999999174,0.0,,orf00796 or (orf01220 and orf01221) or (orf00465 and orf01220 and orf01221),C_c
+PDH,Pyruvate dehydrogenase,coa_c + nad_c + pyr_c --> accoa_c + co2_c + nadh_c,False,0.0,1000.0,0.9999999999999163,0.9999999999999163,0.0,,(orf03564 and orf03566) or (orf03564 and orf03565 and orf03566),C_c
+CYTBD,Cytochrome oxidase bd (ubiquinol-8: 2 protons),2.0 h_c + 0.5 o2_c + q8h2_c --> h2o_c + 2.0 h_e + q8_c,False,0.0,1000.0,0.5338983050847016,0.5338983050847016,0.0,,orf01962 and orf01963,C_c;C_e
+EX_stfrnA_e,EX_stfrnA_e,stfrnA_e <=> ,True,-1000.0,1000.0,0.4174843889384129,0.4174843889384129,0.0,,,C_e
+SMIA1Eabc,Siderophore Mediated Iron Acquisition: Staphyloferrin A export,atp_c + h2o_c + stfrnA_c --> adp_c + h_c + pi_c + stfrnA_e,False,0.0,1000.0,0.4174843889384129,0.4174843889384129,0.0,,orf03132 and orf03133,C_c;C_e
+STAS,Staphyloferrin A synthase,2.0 atp_c + 2.0 cit_c + 3.0 h_c + orn_c --> 2.0 amp_c + 2.0 ppi_c + stfrnA_c,False,0.0,1000.0,0.41748438893841283,0.41748438893841283,0.0,,,C_c
+ACGS,N-acetylglutamate synthase,accoa_c + glu__L_c --> acglu_c + coa_c + h_c,False,0.0,1000.0,0.41748438893841283,0.41748438893841283,0.0,,orf00807,C_c
+ACS,Acetyl-CoA synthetase,ac_c + atp_c + coa_c --> accoa_c + amp_c + ppi_c,False,0.0,1000.0,0.41748438893841283,0.41748438893841283,0.0,,orf03976,C_c
+AGPR,N-acetyl-g-glutamyl-phosphate reductase,acg5sa_c + nadp_c + pi_c <=> acg5p_c + h_c + nadph_c,True,-1000.0,1000.0,-0.4174843889384128,0.4174843889384128,0.0,,orf04178,C_c
+ACGK,Acetylglutamate kinase,acglu_c + atp_c --> acg5p_c + adp_c,False,0.0,1000.0,0.4174843889384128,0.4174843889384128,0.0,,orf04177,C_c
+ACODA,Acetylornithine deacetylase,acorn_c + h2o_c --> ac_c + orn_c,False,0.0,1000.0,0.4174843889384127,0.4174843889384127,0.0,,orf02320 or orf04179,C_c
+ACOTA,Acetylornithine transaminase,acorn_c + akg_c <=> acg5sa_c + glu__L_c,True,-1000.0,1000.0,-0.4174843889384127,0.4174843889384127,0.0,,orf00271 or orf00344 or orf02524,C_c
+DHAK,Dihydroxyacetone kinase,atp_c + dha_c --> adp_c + dhap_c + h_c,False,0.0,1000.0,0.26048171275644444,0.26048171275644444,0.0,,orf03798,C_c
+AROAT,Prephenate transaminase,glu__L_c + h_c + pphn_c <=> Largn_c + akg_c,True,-1000.0,1000.0,0.25245316681532226,0.25245316681532226,0.0,,,C_c
+LASP2OA,L-Aspartate 2-oxoglutarate aminotransferase,Largn_c + oaa_c <=> asp__L_c + h_c + pphn_c,True,-1000.0,1000.0,0.25245316681532226,0.25245316681532226,0.0,,orf03356,C_c
+SUCOAS,Succinyl-CoA synthetase (ADP-forming),atp_c + coa_c + succ_c <=> adp_c + pi_c + succoa_c,True,-1000.0,1000.0,0.25245316681532226,0.25245316681532226,0.0,,orf03035 or (orf03035 and orf03036),C_c
+ALAS,,gly_c + h_c + succoa_c <=> 5aop_c + co2_c + coa_c,True,-1000.0,1000.0,0.25245316681532226,0.25245316681532226,0.0,,,C_c
+G1SAT,Glutamate-1-semialdehyde aminotransferase,glu1sa_c <=> 5aop_c,True,-1000.0,1000.0,-0.25245316681532226,0.25245316681532226,0.0,,orf03531,C_c
+GSEALD,GSEALD,glu__L_c + 2.0 h_c + nadph_c <-- glu1sa_c + h2o_c + nadp_c,False,-1000.0,0.0,-0.25245316681532226,0.25245316681532226,0.0,,,C_c
+NADH18pp,NADH dehydrogenase (demethylmenaquinone-8 & 3 protons) (periplasm),2dmmq8_c + 4.0 h_c + nadh_c --> 2dmmql8_c + 3.0 h_p + nad_c,False,0.0,1000.0,0.2524531668153222,0.2524531668153222,0.0,,(orf01395 and orf01396 and orf01398 and orf01400 and orf01401 and orf01403 and orf01405 and orf01406) or (orf01394 and orf01395 and orf01396 and orf01397 and orf01398 and orf01400 and orf01401 and orf01402 and orf01403 and orf01404 and orf01405) or (orf01394 and orf01395 and orf01396 and orf01397 and orf01398 and orf01399 and orf01400 and orf01401 and orf01402 and orf01403 and orf01404 and orf01405) or (orf01395 and orf01396 and orf01397 and orf01398 and orf01399 and orf01400 and orf01401 and orf01402 and orf01403 and orf01404 and orf01405 and orf01406) or (orf01394 and orf01395 and orf01396 and orf01397 and orf01398 and orf01399 and orf01400 and orf01401 and orf01402 and orf01403 and orf01404 and orf01405 and orf01406),C_c;C_p
+FRD3,Fumarate reductase,2dmmql8_c + fum_c --> 2dmmq8_c + succ_c,False,0.0,1000.0,0.2524531668153222,0.2524531668153222,0.0,,(orf03903 and orf03904 and orf03906) or (orf03903 and orf03904 and orf03905 and orf03906),C_c
+GHMT2r,"Glycine hydroxymethyltransferase, reversible",ser__L_c + thf_c <=> gly_c + h2o_c + mlthf_c,True,-1000.0,1000.0,0.2426404995539499,0.2426404995539499,0.0,,orf01109,C_c
+PSP_L,Phosphoserine phosphatase (L-serine),h2o_c + pser__L_c --> pi_c + ser__L_c,False,0.0,1000.0,0.2426404995539498,0.2426404995539498,0.0,,orf01915 or orf03671,C_c
+PSERT,Phosphoserine transaminase,3php_c + glu__L_c --> akg_c + pser__L_c,False,0.0,1000.0,0.24264049955394978,0.24264049955394978,0.0,,orf02839,C_c
+PGCD,Phosphoglycerate dehydrogenase,3pg_c + nad_c --> 3php_c + h_c + nadh_c,False,0.0,1000.0,0.24264049955394976,0.24264049955394976,0.0,,orf00711,C_c
+ASPT,L-aspartase,asp__L_c --> fum_c + nh4_c,False,0.0,1000.0,0.17484388938446324,0.17484388938446324,0.0,,orf03923,C_c
+ACONTa,"Aconitase (half-reaction A, Citrate hydro-lyase)",cit_c <=> acon_C_c + h2o_c,True,-1000.0,1000.0,0.16503122212309065,0.16503122212309065,0.0,,orf02092 or orf03560,C_c
+ACONTb,"Aconitase (half-reaction B, Isocitrate hydro-lyase)",acon_C_c + h2o_c <=> icit_c,True,-1000.0,1000.0,0.16503122212309065,0.16503122212309065,0.0,,orf02092 or orf03560,C_c
+ICDHyr,Isocitrate dehydrogenase (NADP),icit_c + nadp_c <=> akg_c + co2_c + nadph_c,True,-1000.0,1000.0,0.16503122212309065,0.16503122212309065,0.0,,orf02633,C_c
+PItex,Phosphate transport via diffusion (extracellular to periplasm),pi_e --> pi_p,False,0.0,1000.0,0.1552185548617196,0.1552185548617196,0.0,,orf01433 or orf02817 or orf03025 or orf03204 or orf03414,C_e;C_p
+EX_pi_e,EX_pi_e,pi_e <=> ,True,-1000.0,1000.0,-0.1552185548617196,0.1552185548617196,0.0,,,C_e
+PIt2rpp,Phosphate reversible transport via symport (periplasm),h_p + pi_p --> h_c + pi_c,False,0.0,1000.0,0.15521855486171957,0.15521855486171957,0.0,,orf00228,C_c;C_p
+MTHFC,Methenyltetrahydrofolate cyclohydrolase,h2o_c + methf_c <=> 10fthf_c + h_c,True,-1000.0,1000.0,0.1552185548617181,0.1552185548617181,0.0,,orf03190,C_c
+MTHFD,Methylenetetrahydrofolate dehydrogenase (NADP),mlthf_c + nadp_c <=> methf_c + nadph_c,True,-1000.0,1000.0,0.1552185548617181,0.1552185548617181,0.0,,orf03190,C_c
+GLNS,Glutamine synthetase,atp_c + glu__L_c + nh4_c --> adp_c + gln__L_c + h_c + pi_c,False,0.0,1000.0,0.15521855486171804,0.15521855486171804,0.0,,orf04247,C_c
+GLYCL_2,"Glycine cleavage system, cytosol",co2_c + mlthf_c + nadh_c + nh4_c --> gly_c + nad_c + thf_c,False,0.0,1000.0,0.08742194469223177,0.08742194469223177,0.0,,orf02775,C_c
+GARFT,Phosphoribosylglycinamide formyltransferase,10fthf_c + gar_c <=> fgam_c + h_c + thf_c,True,-1000.0,1000.0,0.07760927743085912,0.07760927743085912,0.0,,orf01181,C_c
+GAPDi_nadp,Glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating),13dpg_c + h_c + nadph_c --> g3p_c + nadp_c + pi_c,False,0.0,1000.0,0.07760927743085906,0.07760927743085906,0.0,,orf01955,C_c
+GLUPRT,Glutamine phosphoribosyldiphosphate amidotransferase,gln__L_c + h2o_c + prpp_c --> glu__L_c + ppi_c + pram_c,False,0.0,1000.0,0.07760927743085905,0.07760927743085905,0.0,,orf01369,C_c
+PRAIS,Phosphoribosylaminoimidazole synthase,atp_c + fpram_c --> adp_c + air_c + h_c + pi_c,False,0.0,1000.0,0.07760927743085903,0.07760927743085903,0.0,,orf01182,C_c
+ADSL2r,Adenylosuccinate lyase,25aics_c <=> aicar_c + fum_c,True,-1000.0,1000.0,0.07760927743085902,0.07760927743085902,0.0,,orf02638,C_c
+PPM,Phosphopentomutase,r1p_c <=> r5p_c,True,-1000.0,1000.0,-0.07760927743085902,0.07760927743085902,0.0,,orf03676,C_c
+PRASCSi,Phosphoribosylaminoimidazolesuccinocarboxamide synthase,5aizc_c + asp__L_c + atp_c --> 25aics_c + adp_c + h_c + pi_c,False,0.0,1000.0,0.07760927743085902,0.07760927743085902,0.0,,orf01193,C_c
+PRFGS,Phosphoribosylformylglycinamidine synthase,atp_c + fgam_c + gln__L_c + h2o_c --> adp_c + fpram_c + glu__L_c + 2.0 h_c + pi_c,False,0.0,1000.0,0.07760927743085902,0.07760927743085902,0.0,,orf01103,C_c
+IMPC,IMP cyclohydrolase,h2o_c + imp_c <=> fprica_c,True,-1000.0,1000.0,-0.07760927743085896,0.07760927743085896,0.0,,orf04057,C_c
+AICART,Phosphoribosylaminoimidazolecarboxamide formyltransferase,10fthf_c + aicar_c <=> fprica_c + thf_c,True,-1000.0,1000.0,0.07760927743085895,0.07760927743085895,0.0,,orf04057,C_c
+R1PK,Ribose 1-phosphokinase,atp_c + r1p_c --> adp_c + h_c + r15bp_c,False,0.0,1000.0,0.07760927743085892,0.07760927743085892,0.0,,,C_c
+R15BPK,"Ribose-1,5-bisphosphokinase",atp_c + r15bp_c --> adp_c + prpp_c,False,0.0,1000.0,0.07760927743085892,0.07760927743085892,0.0,,,C_c
+GK1,Guanylate kinase (GMP:ATP),atp_c + gmp_c <=> adp_c + gdp_c,True,-1000.0,1000.0,0.0776092774308589,0.0776092774308589,0.0,,orf00084,C_c
+PPRGL,Phosphoribosylamine---glycine ligase,atp_c + gly_c + pram_c <=> adp_c + gar_c + h_c + pi_c,True,-1000.0,1000.0,0.0776092774308589,0.0776092774308589,0.0,,,C_c
+AIRCr,Phosphoribosylaminoimidazole carboxylase,air_c + co2_c <=> 5aizc_c + h_c,True,-1000.0,1000.0,0.07760927743085887,0.07760927743085887,0.0,,orf00060,C_c
+IMPD,IMP dehydrogenase,h2o_c + imp_c + nad_c --> h_c + nadh_c + xmp_c,False,0.0,1000.0,0.07760927743085873,0.07760927743085873,0.0,,orf00880 or orf01146,C_c
+GMPS,GMP synthase,atp_c + nh4_c + xmp_c --> amp_c + gmp_c + 2.0 h_c + ppi_c,False,0.0,1000.0,0.07760927743085873,0.07760927743085873,0.0,,orf01147 or orf01318,C_c
+PMANM,Phosphomannomutase,man1p_c <=> man6p_c,True,-1000.0,1000.0,-0.07760927743085873,0.07760927743085873,0.0,,orf01574 or orf01588,C_c
+MAN6PI,Mannose-6-phosphate isomerase,man6p_c <=> f6p_c,True,-1000.0,1000.0,-0.07760927743085873,0.07760927743085873,0.0,,orf01631 or orf02408,C_c
+MAN1PT2,Mannose-1-phosphate guanylyltransferase (GDP),gdp_c + h_c + man1p_c --> gdpmann_c + pi_c,False,0.0,1000.0,0.07760927743085871,0.07760927743085871,0.0,,orf01573 or orf01587,C_c
+GDPDDM2GDPOFUC,GDP-4-dehydro-6-deoxy-D-mannose to GDP-4-oxo-L-fucose,gdpddman_c --> gdpofuc_c,False,0.0,1000.0,0.07760927743085871,0.07760927743085871,0.0,,,c
+GOFUCR,GDP-L-fucose synthase,gdpofuc_c + h_c + nadph_c --> gdpfuc_c + nadp_c,False,0.0,1000.0,0.07760927743085871,0.07760927743085871,0.0,,orf01570 or orf01585,C_c;c
+DM_gdpfuc_c,GDP-L-fucose demand,gdpfuc_c --> ,False,0.0,1000.0,0.07760927743085871,0.07760927743085871,1.0,,,c
+GMAND,GDP-mannose dehydratase,gdpmann_c --> gdpddman_c + h2o_c,False,0.0,1000.0,0.07760927743085871,0.07760927743085871,0.0,,orf01569 or orf01584,C_c;c
+RPE,Ribulose 5-phosphate 3-epimerase,ru5p__D_c <=> xu5p__D_c,True,-1000.0,1000.0,-0.05173951828723902,0.05173951828723902,0.0,,orf00330,C_c
+RPI,Ribose-5-phosphate isomerase,r5p_c <=> ru5p__D_c,True,-1000.0,1000.0,-0.05173951828723902,0.05173951828723902,0.0,,orf00710 or orf01780,C_c
+TKT2,Transketolase,e4p_c + xu5p__D_c <=> f6p_c + g3p_c,True,-1000.0,1000.0,-0.02586975914361999,0.02586975914361999,0.0,,orf00701 or orf01205 or orf01708 or orf01709 or (orf01708 and orf01709),C_c
+TALA,Transaldolase,g3p_c + s7p_c <=> e4p_c + f6p_c,True,-1000.0,1000.0,-0.025869759143619983,0.025869759143619983,0.0,,orf01206 or orf03650,C_c
+TKT1,Transketolase,r5p_c + xu5p__D_c <=> g3p_c + s7p_c,True,-1000.0,1000.0,-0.025869759143619983,0.025869759143619983,0.0,,orf00701 or orf01205 or orf01708 or orf01709 or (orf01708 and orf01709),C_c

@@ -1,0 +1,5 @@
+item,reaction_id,flux
+GDP-L-FUC production,DM_gdpfuc_c,0.10350597609561626
+glucose uptake,SK_glc__D_e,-7.16
+O2 uptake,EX_o2_e,-6.332868525896417
+GLCDpp (gcd) flux,GLCDpp,2.0

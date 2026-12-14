@@ -1,0 +1,34 @@
+﻿model,reaction_id,description,lower_bound,upper_bound,unit,source_of_bound
+Model-1,EX_glc__D_e,D-glucose exchange (aerobic minimal glucose medium),-7.16,1000,mmol/gDW/h,set
+Model-1,EX_o2_e,Oxygen exchange,-1000,1000,mmol/gDW/h,set
+Model-1,EX_nh4_e,Ammonium exchange,-1000,1000,mmol/gDW/h,set
+Model-1,EX_pi_e,Phosphate exchange,-1000,1000,mmol/gDW/h,set
+Model-1,EX_h2o_e,Water exchange,-1000,1000,mmol/gDW/h,set
+Model-1,EX_h_e,Proton exchange,-1000,1000,mmol/gDW/h,set
+Model-1,EX_stfrnA_e,Staphyloferrin A exchange,-1000,1000,mmol/gDW/h,set
+Model-1,ATPM,ATP maintenance requirement (relaxed),0,1000,mmol/gDW/h,lower bound set; upper bound model default
+Model-1,DM_gdpfuc_c,GDP-L-fucose demand (objective),0,1000,mmol/gDW/h,added
+Model-1,GLCDpp,"Glucose dehydrogenase (gcd; ubiquinone-8 acceptor, periplasm)",0,1000,mmol/gDW/h,model default (not constrained)
+Model-1,CS,Citrate synthase (gltA),0,1000,mmol/gDW/h,model default (not constrained)
+Model-2,EX_glc__D_e,D-glucose exchange (aerobic minimal glucose medium),-7.16,1000,mmol/gDW/h,set
+Model-2,EX_o2_e,Oxygen exchange,-1000,1000,mmol/gDW/h,set
+Model-2,EX_nh4_e,Ammonium exchange,-1000,1000,mmol/gDW/h,set
+Model-2,EX_pi_e,Phosphate exchange,-1000,1000,mmol/gDW/h,set
+Model-2,EX_h2o_e,Water exchange,-1000,1000,mmol/gDW/h,set
+Model-2,EX_h_e,Proton exchange,-1000,1000,mmol/gDW/h,set
+Model-2,EX_stfrnA_e,Staphyloferrin A exchange,-1000,1000,mmol/gDW/h,set
+Model-2,ATPM,ATP maintenance requirement (relaxed),0,1000,mmol/gDW/h,lower bound set; upper bound model default
+Model-2,DM_gdpfuc_c,GDP-L-fucose demand (objective),0,1000,mmol/gDW/h,added
+Model-2,GLCDpp,"Glucose dehydrogenase (gcd; ubiquinone-8 acceptor, periplasm)",2.0,1000,mmol/gDW/h,set (gcd enforced)
+Model-2,CS,Citrate synthase (gltA),0,1000,mmol/gDW/h,model default (not constrained)
+Model-3,EX_glc__D_e,D-glucose exchange (aerobic minimal glucose medium),-7.16,1000,mmol/gDW/h,set
+Model-3,EX_o2_e,Oxygen exchange,-1000,1000,mmol/gDW/h,set
+Model-3,EX_nh4_e,Ammonium exchange,-1000,1000,mmol/gDW/h,set
+Model-3,EX_pi_e,Phosphate exchange,-1000,1000,mmol/gDW/h,set
+Model-3,EX_h2o_e,Water exchange,-1000,1000,mmol/gDW/h,set
+Model-3,EX_h_e,Proton exchange,-1000,1000,mmol/gDW/h,set
+Model-3,EX_stfrnA_e,Staphyloferrin A exchange,-1000,1000,mmol/gDW/h,set
+Model-3,ATPM,ATP maintenance requirement (relaxed),0,1000,mmol/gDW/h,lower bound set; upper bound model default
+Model-3,DM_gdpfuc_c,GDP-L-fucose demand (objective),0,1000,mmol/gDW/h,added
+Model-3,GLCDpp,"Glucose dehydrogenase (gcd; ubiquinone-8 acceptor, periplasm)",0,1000,mmol/gDW/h,model default (not constrained)
+Model-3,CS,Citrate synthase (gltA),0,1.0,mmol/gDW/h,upper bound set (gltA limitation)
